@@ -111,4 +111,4 @@ npm run build
 
 ## Live Demo & Submission Notes
 
-**Vercel deployment URL:** `<your-vercel-deployment-url>`
+**Vercel deployment URL:** https://accuknox-cnapp-dashboard-gold.vercel.app/
