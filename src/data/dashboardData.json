@@ -1,0 +1,126 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "tabLabel": "CSPM",
+      "title": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "text": "Overview of connected and disconnected cloud accounts.",
+          "type": "donut",
+          "visible": true,
+          "chartData": {
+            "total": 2,
+            "totalLabel": "Total",
+            "segments": [
+              { "label": "Connected", "value": 2, "color": "#5865f2" },
+              { "label": "Not Connected", "value": 2, "color": "#3f4147" }
+            ]
+          }
+        },
+        {
+          "id": "cloud-risk-assessment",
+          "name": "Cloud Account Risk Assessment",
+          "text": "Security posture breakdown across cloud checks.",
+          "type": "donut",
+          "visible": true,
+          "chartData": {
+            "total": 9659,
+            "totalLabel": "Total",
+            "segments": [
+              { "label": "Failed", "value": 1689, "color": "#da373c" },
+              { "label": "Warning", "value": 681, "color": "#f0b232" },
+              { "label": "Not available", "value": 36, "color": "#6d6f78" },
+              { "label": "Passed", "value": 7253, "color": "#23a55a" }
+            ]
+          }
+        },
+        {
+          "id": "iam-policy-drift",
+          "name": "IAM Policy Drift Summary",
+          "text": "Tracks unintended permission escalations across AWS and GCP roles.",
+          "type": "bar",
+          "visible": false,
+          "chartData": {
+            "total": 42,
+            "totalLabel": "Drifted Policies",
+            "segments": [
+              { "label": "Critical", "value": 4, "color": "#991b1b" },
+              { "label": "High", "value": 12, "color": "#da373c" },
+              { "label": "Medium", "value": 18, "color": "#f0b232" },
+              { "label": "Low", "value": 8, "color": "#6d6f78" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "tabLabel": "CWPP",
+      "title": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "text": "No Graph data available!",
+          "type": "empty",
+          "visible": true
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "text": "No Graph data available!",
+          "type": "empty",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "tabLabel": "Image",
+      "title": "Registry Scan",
+      "widgets": [
+        {
+          "id": "image-risk-assessment",
+          "name": "Image Risk Assessment",
+          "text": "Total Vulnerabilities",
+          "type": "bar",
+          "visible": true,
+          "chartData": {
+            "total": 1470,
+            "totalLabel": "Total Vulnerabilities",
+            "segments": [
+              { "label": "Critical", "value": 9, "color": "#991b1b" },
+              { "label": "High", "value": 150, "color": "#da373c" },
+              { "label": "Medium", "value": 450, "color": "#f0b232" },
+              { "label": "Low", "value": 861, "color": "#6d6f78" }
+            ]
+          }
+        },
+        {
+          "id": "image-security-issues",
+          "name": "Image Security Issues",
+          "text": "Total Images",
+          "type": "bar",
+          "visible": true,
+          "chartData": {
+            "total": 2,
+            "totalLabel": "Total Images",
+            "segments": [
+              { "label": "Critical", "value": 2, "color": "#991b1b" },
+              { "label": "High", "value": 2, "color": "#da373c" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "tabLabel": "Ticket",
+      "title": "Ticket Management",
+      "widgets": []
+    }
+  ]
+}
